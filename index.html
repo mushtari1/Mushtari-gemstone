@@ -12,10 +12,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --green1:#0b3d1f; --green2:#14632f; --green3:#1e7a3c; --deep:#06240f;
+    /* Theme (user 2026-12-17): black, green, yellow, golden */
+    --green1:#050806; --green2:#0f5a2a; --green3:#18a04a; --deep:#020403; --yellow:#f5d33a;
     --gold:#d4a73a; --gold2:#f6dc8a; --gold3:#a8781c;
-    --band1:#b8321a; --band2:#e8a33a;
-    --text:#f4efe0; --muted:#cfe0cf; --card:rgba(4,30,13,.72); --line:rgba(214,167,58,.35);
+    --band1:#0f7a36; --band2:#f5d33a;
+    --text:#f7f1df; --muted:#cfd8c8; --card:rgba(10,16,12,.86); --line:rgba(214,167,58,.38);
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -23,10 +24,11 @@
     font-family:'Poppins',sans-serif;color:var(--text);line-height:1.6;
     background-color:var(--green1);
     background-image:
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='5'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 .1  0 0 0 0 0  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
-      radial-gradient(circle at 15% 20%,var(--green3),transparent 45%),
-      radial-gradient(circle at 85% 75%,var(--green2),transparent 50%),
-      linear-gradient(160deg,var(--green2),var(--deep));
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='5'/%3E%3CfeColorMatrix values='0 0 0 0 .08  0 0 0 0 .07  0 0 0 0 .02  0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+      radial-gradient(circle at 50% 0%,rgba(212,167,58,.20),transparent 40%),
+      radial-gradient(circle at 90% 65%,rgba(24,160,74,.16),transparent 36%),
+      radial-gradient(circle at 20% 95%,rgba(245,211,58,.10),transparent 35%),
+      linear-gradient(170deg,#0a0f0b,#020403 60%,#06140a);
     background-attachment:fixed;
   }
   a{color:inherit;text-decoration:none}
@@ -41,7 +43,7 @@
   .urdu{font-family:'Noto Nastaliq Urdu',serif;direction:rtl}
   .gold-line{height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);border:0}
 
-  header{position:sticky;top:0;z-index:50;background:rgba(6,36,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header{position:sticky;top:0;z-index:50;background:rgba(3,5,4,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   nav{display:flex;align-items:center;justify-content:space-between;height:68px}
   .logo{display:flex;align-items:center;gap:8px;font-family:'Cinzel',serif;font-weight:800;font-size:1.35rem}
   .menu{display:flex;gap:26px;font-size:.92rem}
@@ -91,7 +93,7 @@
   .title p{color:var(--muted);margin-top:6px}
   .title .gold-line{width:180px;margin:14px auto 0}
 
-  .band{background:linear-gradient(90deg,var(--band1),var(--band2),var(--band1));color:#2a1200;text-align:center;
+  .band{background:linear-gradient(90deg,var(--band1),var(--gold),var(--band2),var(--gold),var(--band1));color:#061a0c;text-align:center;
     padding:12px 10px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.2rem;border-top:1px solid var(--gold2);border-bottom:1px solid var(--gold2)}
 
   .badges{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
@@ -139,7 +141,7 @@
   .clist a:hover{border-color:var(--gold);background:rgba(214,167,58,.08)}
   .clist span{font-size:1.3rem}
 
-  footer{text-align:center;padding:26px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);background:rgba(6,36,15,.85)}
+  footer{text-align:center;padding:26px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);background:rgba(2,4,3,.92)}
 
   .wa-float{position:fixed;bottom:22px;right:22px;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;font-size:1.8rem;box-shadow:0 6px 20px rgba(0,0,0,.45);z-index:60}
 
@@ -151,6 +153,32 @@
     .hero-gems .gem{width:80px;height:80px;margin:0 -8px}
     .logo{font-size:1.1rem}
   }
+  /* "Aapka Pathar Kaun Sa Hai?" finder */
+  .finder{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 20px;max-width:820px;margin:auto;box-shadow:0 0 40px rgba(24,160,74,.15)}
+  .ftabs{display:flex;gap:10px;justify-content:center;margin-bottom:22px;flex-wrap:wrap}
+  .ftabs button{flex:1 1 220px;max-width:330px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:#0b120d;color:var(--text);font-family:inherit;font-weight:600;cursor:pointer;transition:.25s}
+  .ftabs button.on{background:linear-gradient(180deg,var(--yellow),var(--gold) 60%,var(--gold3));color:#1d1402;border-color:var(--gold2);box-shadow:0 0 18px rgba(245,211,58,.35)}
+  .fpane{display:none}.fpane.on{display:block}
+  .frow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:14px}
+  .frow label{display:block;font-size:.8rem;color:var(--gold2);margin-bottom:4px}
+  .frow input,.frow select{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#050806;color:var(--text);font-family:inherit;font-size:1rem;color-scheme:dark}
+  .fgo{width:100%;padding:14px;border:0;border-radius:14px;font-weight:700;font-size:1.05rem;cursor:pointer;font-family:inherit;background:linear-gradient(90deg,var(--green2),var(--green3));color:#fff;box-shadow:0 6px 20px rgba(24,160,74,.35)}
+  .fres{margin-top:20px}
+  .rcard{display:flex;gap:16px;align-items:center;background:#070b08;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+  .rcard .gem{width:72px;height:72px}
+  .rcard h4{font-family:'Cinzel',serif;color:var(--yellow);font-size:.8rem;letter-spacing:1px}
+  .rcard h3{font-size:1.45rem;line-height:1.2}
+  .rcard p{color:var(--muted);font-size:.88rem}
+  .rcard .ur{font-family:'Noto Nastaliq Urdu',serif;color:var(--gold2)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .chips span{background:rgba(24,160,74,.18);border:1px solid rgba(24,160,74,.5);color:#d9f5df;padding:4px 10px;border-radius:20px;font-size:.8rem}
+  .chart{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+  .chart div{background:#070b08;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+  .chart b{display:block;color:var(--yellow);font-size:.75rem;letter-spacing:1px}
+  .chart span{font-size:1rem}
+  .fnote{font-size:.78rem;color:var(--muted);text-align:center;margin-top:14px;line-height:1.5}
+  .fwa{display:block;text-align:center;margin-top:12px}
+  @media(max-width:520px){.chart{grid-template-columns:1fr 1fr 1fr}.chart span{font-size:.85rem}.rcard{align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -169,6 +197,7 @@
     <button class="burger" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
     <div class="menu">
       <a href="#home">Home</a>
+      <a href="#mystone" style="color:var(--yellow);font-weight:600">🔮 Aapka Pathar</a>
       <a href="#birthstones">Birthstones</a>
       <a href="#collection">Collection</a>
       <a href="#about">About</a>
@@ -193,7 +222,8 @@
     </div>
     <div class="urdu">اصلی پتھر، بھروسے کے ساتھ</div>
     <p class="tag">Specialists in Natural Astrological Gemstones, Diamonds and Fine Jewelry.<br>Certified &amp; Authentic Gemstones.</p>
-    <a href="#collection" class="btn btn-gold">View Collection</a>
+    <a href="#mystone" class="btn btn-gold">🔮 Aapka Pathar Kaun Sa Hai?</a>
+    <a href="#collection" class="btn btn-line">View Collection</a>
     <a class="btn btn-line waLink" target="_blank">💬 Order on WhatsApp</a>
   </div>
 </section>
@@ -206,6 +236,38 @@
     <div class="badge"><div>⛰️</div><h3>100% Natural</h3><p>Asli, qudrati pathar</p></div>
     <div class="badge"><div>💍</div><h3>Fine Jewelry</h3><p>Anguthi, pendant aur custom design</p></div>
     <div class="badge"><div>🚚</div><h3>Nationwide Delivery</h3><p>Pure Pakistan mein delivery</p></div>
+  </div>
+</section>
+
+<section id="mystone">
+  <div class="wrap">
+    <div class="title"><h2 class="gold-text">Aapka Pathar Kaun Sa Hai?</h2><p class="urdu" style="color:var(--gold2)">آپ کا پتھر کون سا ہے؟</p><hr class="gold-line"></div>
+    <div class="finder">
+      <div class="ftabs">
+        <button class="on" data-p="p-dob">🎂 Date of Birth se Pathar</button>
+        <button data-p="p-zaicha">🔭 Zaicha / Kundli (Birth Time)</button>
+      </div>
+
+      <div class="fpane on" id="p-dob">
+        <div class="frow"><div><label>Date of Birth</label><input type="date" id="dob1"></div></div>
+        <button class="fgo" id="go1">✨ Mera Pathar Dikhao</button>
+        <div class="fres" id="res1"></div>
+      </div>
+
+      <div class="fpane" id="p-zaicha">
+        <div class="frow">
+          <div><label>Date of Birth</label><input type="date" id="dob2"></div>
+          <div><label>Birth Time (waqt-e-paidaish)</label><input type="time" id="tob2"></div>
+          <div><label>Birth City (shehar)</label><select id="city2"></select></div>
+        </div>
+        <button class="fgo" id="go2">🔭 Zaicha Nikalo</button>
+        <div class="fres" id="res2"></div>
+      </div>
+
+      <p class="fnote">⚠️ Ye maloomat riwayati ilm-e-nujoom (astrology) ke mutabiq hai, sirf rehnumai aur shauq ke liye.
+        Qismat, sehat aur rizq ka maalik sirf Allah hai; koi pathar inhein badalne ki zamanat nahi deta.
+        Pathar pehnne se pehle apni marzi aur mashware se faisla karein.</p>
+    </div>
   </div>
 </section>
 
@@ -321,6 +383,120 @@ filters.addEventListener("click", e => {
 render("All");
 
 document.querySelectorAll(".menu a").forEach(a => a.onclick = () => document.querySelector(".menu").classList.remove("open"));
+</script>
+<script>
+/* ===== Aapka Pathar Kaun Sa Hai? (user 2026-12-17) =====
+   Tab 1: date of birth -> birthstone (month) + burj (Western sun sign) and its traditional stone.
+   Tab 2: date + time + city -> simple Vedic zaicha (sidereal, Lahiri): Lagna, Chandra Rashi, Surya Rashi,
+   with the traditional stone of the Lagna lord and Rashi lord, and traditional work suggestions.
+   Astronomy: Meeus low-precision Sun/Moon (~0.3 deg) and the standard ascendant formula. */
+(function(){
+const PL = {
+  mars:   {n:"Mirreekh (Mars)",   st:"Moonga",  en:"Red Coral",       ur:"مونگا",  c:"#d2452c", work:["Army / Police","Engineering","Sports","Surgery / Medical","Property","Machinery"]},
+  venus:  {n:"Zohra (Venus)",     st:"Heera / Opal", en:"Diamond / Opal", ur:"ہیرا", c:"#e8eef5", work:["Fashion / Design","Jewellery","Arts / Music","Beauty / Cosmetics","Hotel / Food","Media"]},
+  mercury:{n:"Utarid (Mercury)",  st:"Zamurrad (Panna)", en:"Emerald", ur:"زمرد", c:"#14a04b", work:["Business / Trading","Accounts / Banking","IT / Computer","Writing / Teaching","Marketing","Media"]},
+  moon:   {n:"Qamar (Moon)",      st:"Moti",    en:"Pearl",           ur:"موتی",   c:"#efe6d6", work:["Nursing / Care","Food / Restaurant","Travel / Shipping","Public Dealing","Dairy / Water work","Hospitality"]},
+  sun:    {n:"Shams (Sun)",       st:"Yaqoot (Manik)", en:"Ruby",     ur:"یاقوت",  c:"#d1121b", work:["Government Job","Leadership / Management","Politics / Admin","Medicine","Own Business","Gold Trade"]},
+  jupiter:{n:"Mushtari (Jupiter)",st:"Pukhraj", en:"Yellow Sapphire", ur:"پکھراج", c:"#f0c20e", work:["Teaching / Education","Law / Legal","Finance / Banking","Counselling","Religious Knowledge","Consultancy"]},
+  saturn: {n:"Zuhal (Saturn)",    st:"Neelam",  en:"Blue Sapphire",   ur:"نیلم",   c:"#1f4fd8", work:["Property / Construction","Mining / Oil","Agriculture","Research","Industry / Factory","Old goods / Iron"]}
+};
+const SIGNS = [ // English, Hindi, Urdu burj, lord, element
+  ["Aries","Mesh","حمل","mars","fire"],["Taurus","Vrishabh","ثور","venus","earth"],["Gemini","Mithun","جوزا","mercury","air"],
+  ["Cancer","Kark","سرطان","moon","water"],["Leo","Simha","اسد","sun","fire"],["Virgo","Kanya","سنبلہ","mercury","earth"],
+  ["Libra","Tula","میزان","venus","air"],["Scorpio","Vrishchik","عقرب","mars","water"],["Sagittarius","Dhanu","قوس","jupiter","fire"],
+  ["Capricorn","Makar","جدی","saturn","earth"],["Aquarius","Kumbh","دلو","saturn","air"],["Pisces","Meen","حوت","jupiter","water"]
+];
+const BURJ_ROMAN = ["Hamal","Saur","Jauza","Sartan","Asad","Sumbula","Meezan","Aqrab","Qaus","Jadi","Dalw","Hoot"];
+const TRAIT = {fire:"Josh, himmat aur leadership", earth:"Mehnat, sabr aur bharosa", air:"Zehanat, baat-cheet aur naye khayal", water:"Jazbaat, hamdardi aur gehri soch"};
+const BIRTH = [["January","Garnet","#9e1424"],["February","Amethyst","#7b3fb8"],["March","Aquamarine","#6cc4e8"],["April","Diamond","#dfe8f2"],
+  ["May","Emerald (Zamurrad)","#14a04b"],["June","Pearl (Moti)","#efe6d6"],["July","Ruby (Yaqoot)","#d1121b"],["August","Peridot","#8cc63f"],
+  ["September","Sapphire (Neelam)","#1f4fd8"],["October","Opal / Tourmaline","#e8457e"],["November","Topaz / Citrine","#f0a50e"],["December","Turquoise (Feroza)","#2bb5b0"]];
+const CITIES = [["Karachi",24.86,67.01,5],["Lahore",31.55,74.34,5],["Islamabad",33.69,73.05,5],["Rawalpindi",33.60,73.04,5],
+  ["Faisalabad",31.42,73.08,5],["Multan",30.16,71.52,5],["Hyderabad",25.40,68.37,5],["Peshawar",34.01,71.58,5],["Quetta",30.18,66.98,5],
+  ["Sialkot",32.49,74.53,5],["Gujranwala",32.16,74.19,5],["Sukkur",27.70,68.86,5],["Bahawalpur",29.40,71.68,5],["Sargodha",32.08,72.67,5],
+  ["Abbottabad",34.15,73.22,5],["Mardan",34.20,72.04,5],["Larkana",27.56,68.21,5],["Nawabshah",26.25,68.41,5],["Rahim Yar Khan",28.42,70.30,5],
+  ["Dera Ghazi Khan",30.05,70.63,5],["Mirpur (AJK)",33.15,73.75,5],["Muzaffarabad",34.37,73.47,5],["Gilgit",35.92,74.31,5],
+  ["Dubai",25.20,55.27,4],["Abu Dhabi",24.45,54.38,4],["Muscat",23.59,58.41,4],["Doha",25.29,51.53,3],["Riyadh",24.71,46.68,3],
+  ["Jeddah",21.49,39.19,3],["Makkah",21.39,39.86,3],["Madinah",24.47,39.61,3],["Kuwait",29.38,47.98,3]];
+const wa = msg => `https://wa.me/923251556666?text=${encodeURIComponent(msg)}`;
+const $ = id => document.getElementById(id);
+const rad = d => d*Math.PI/180, norm = d => ((d%360)+360)%360;
+
+function westernSign(m, d){ // tropical sun sign by date
+  const start = [[3,21],[4,20],[5,21],[6,21],[7,23],[8,23],[9,23],[10,23],[11,22],[12,22],[1,20],[2,19]];
+  let idx = 9; // Capricorn default (Dec 22 - Jan 19)
+  for(let i=0;i<12;i++){ const [sm,sd]=start[i], [em,ed]=start[(i+1)%12];
+    const v=m*100+d, s=sm*100+sd, e=em*100+ed;
+    if(s<e ? (v>=s && v<e) : (v>=s || v<e)){ idx=i; break; } }
+  return idx;
+}
+function stoneCard(title, sign, extra){
+  const p = PL[SIGNS[sign][3]];
+  return `<div class="rcard"><div class="gem" style="--c:${p.c}"></div><div>
+    <h4>${title}</h4><h3 class="gold-text">${p.st} <span class="ur">${p.ur}</span></h3>
+    <p>${p.en} · Hakim sayyara: ${p.n}${extra?`<br>${extra}`:""}</p></div></div>`;
+}
+function dob1(){
+  const v = $("dob1").value; if(!v){ $("res1").innerHTML = "<p class='fnote'>Pehle date of birth likhein.</p>"; return; }
+  const [y,m,d] = v.split("-").map(Number), b = BIRTH[m-1], s = westernSign(m,d), S = SIGNS[s];
+  $("res1").innerHTML = `
+    <div class="rcard"><div class="gem" style="--c:${b[2]}"></div><div><h4>BIRTHSTONE · ${b[0].toUpperCase()}</h4>
+      <h3 class="gold-text">${b[1]}</h3><p>Aap ke paidaish ke mahine ka pathar</p></div></div>
+    ${stoneCard(`AAP KA BURJ: ${BURJ_ROMAN[s].toUpperCase()} (${S[0]})`, s, `<span class="ur">برج ${S[2]}</span> · Mizaaj: ${TRAIT[S[4]]}`)}
+    <p class="fnote">Zyada sahih zaicha ke liye <b>"Zaicha / Kundli"</b> tab mein birth time aur shehar bhi daalein.</p>
+    <a class="btn btn-gold fwa" target="_blank" href="${wa(`Assalam o Alaikum, meri date of birth ${v} hai. Birthstone: ${b[1]}, burj ${BURJ_ROMAN[s]}: ${PL[S[3]].st}. Mujhe is pathar ki details chahiye.`)}">💬 Ye Pathar Order / Mashwara (WhatsApp)</a>`;
+  try{ gtag('event','stone_finder',{mode:'dob',sign:S[0]}); }catch(e){}
+}
+function pkDst(y,m,d){ // Pakistan used +6 in summer 2008 and 2009
+  const v=m*100+d; return (y===2008 && v>=601 && v<=1031) || (y===2009 && v>=415 && v<=1031);
+}
+function astro(y,m,d,hh,mm,lat,lon,tz){
+  let ut = hh + mm/60 - tz, Y=y, M=m, D=d + ut/24;
+  if(M<=2){ Y--; M+=12; }
+  const A=Math.floor(Y/100), B=2-A+Math.floor(A/4);
+  const JD = Math.floor(365.25*(Y+4716))+Math.floor(30.6001*(M+1))+D+B-1524.5, T=(JD-2451545)/36525;
+  // Sun
+  const Ms=norm(357.52911+35999.05029*T), L0=norm(280.46646+36000.76983*T);
+  const sun = norm(L0 + (1.914602-0.004817*T)*Math.sin(rad(Ms)) + 0.019993*Math.sin(rad(2*Ms)) + 0.000289*Math.sin(rad(3*Ms)));
+  // Moon (main periodic terms)
+  const Lp=norm(218.3164477+481267.88123421*T), Dm=norm(297.8501921+445267.1114034*T), Mm=norm(134.9633964+477198.8675055*T), F=norm(93.2720950+483202.0175233*T);
+  const t=[[6.289,0,0,1,0],[1.274,2,0,-1,0],[0.658,2,0,0,0],[0.214,0,0,2,0],[-0.186,0,1,0,0],[-0.114,0,0,0,2],[0.059,2,0,-2,0],[0.057,2,-1,-1,0],
+    [0.053,2,0,1,0],[0.046,2,-1,0,0],[0.041,0,-1,1,0],[-0.035,1,0,0,0],[-0.030,0,1,1,0],[0.015,2,0,0,-2],[-0.013,0,0,1,2],[0.011,4,0,-1,0]];
+  let moon=Lp; for(const [a,kd,km,kmp,kf] of t) moon += a*Math.sin(rad(kd*Dm+km*Ms+kmp*Mm+kf*F)); moon=norm(moon);
+  // Ascendant
+  const eps=rad(23.4392911-0.0130042*T), th=rad(norm(280.46061837+360.98564736629*(JD-2451545)+lon));
+  const asc = norm(Math.atan2(Math.cos(th), -(Math.sin(th)*Math.cos(eps)+Math.tan(rad(lat))*Math.sin(eps)))*180/Math.PI);
+  const ayan = 23.853 + (y + (m-1)/12 - 2000)*0.013968; // Lahiri
+  return {lagna:Math.floor(norm(asc-ayan)/30), moon:Math.floor(norm(moon-ayan)/30), sun:Math.floor(norm(sun-ayan)/30)};
+}
+function dob2(){
+  const v=$("dob2").value, tm=$("tob2").value, c=CITIES[$("city2").value];
+  if(!v || !tm){ $("res2").innerHTML = "<p class='fnote'>Date of birth aur birth time dono likhein.</p>"; return; }
+  const [y,m,d]=v.split("-").map(Number), [hh,mm]=tm.split(":").map(Number);
+  const tz = c[3] + (c[3]===5 && pkDst(y,m,d) ? 1 : 0);
+  const r = astro(y,m,d,hh,mm,c[1],c[2],tz), L=SIGNS[r.lagna], R=SIGNS[r.moon], Sn=SIGNS[r.sun], lp=PL[L[3]];
+  const name = i => `${SIGNS[i][1]}<br><span class="ur" style="font-size:.85rem">${SIGNS[i][2]}</span>`;
+  $("res2").innerHTML = `
+    <div class="chart">
+      <div><b>LAGNA</b><span>${name(r.lagna)}</span></div>
+      <div><b>CHANDRA RASHI</b><span>${name(r.moon)}</span></div>
+      <div><b>SURYA RASHI</b><span>${name(r.sun)}</span></div>
+    </div>
+    ${stoneCard("AAP KA KHAAS PATHAR (LAGNA KE MUTABIQ)", r.lagna, `Mizaaj: ${TRAIT[L[4]]}`)}
+    ${R[3]!==L[3] ? stoneCard("DOOSRA PATHAR (CHANDRA RASHI)", r.moon, "") : ""}
+    <div class="rcard" style="display:block"><h4>KAUN SA KAAM SOOT KARTA HAI (riwayati ilm-e-nujoom)</h4>
+      <div class="chips">${lp.work.map(w=>`<span>${w}</span>`).join("")}</div></div>
+    <a class="btn btn-gold fwa" target="_blank" href="${wa(`Assalam o Alaikum, mera zaicha: DOB ${v}, waqt ${tm}, ${c[0]}. Lagna ${L[1]}, Rashi ${R[1]}. Pathar: ${lp.st}. Mujhe mashwara aur pathar chahiye.`)}">💬 Muhammad Afroz se Mashwara (WhatsApp)</a>`;
+  try{ gtag('event','stone_finder',{mode:'zaicha',lagna:L[0]}); }catch(e){}
+}
+$("city2").innerHTML = CITIES.map((c,i)=>`<option value="${i}">${c[0]}</option>`).join("");
+$("go1").onclick = dob1; $("go2").onclick = dob2;
+document.querySelectorAll(".ftabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".ftabs button").forEach(x=>x.classList.toggle("on", x===b));
+  document.querySelectorAll(".fpane").forEach(p=>p.classList.toggle("on", p.id===b.dataset.p));
+});
+window.__astro = astro;
+})();
 </script>
 </body>
 </html>
