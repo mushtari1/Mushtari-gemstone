@@ -67,6 +67,7 @@
     background:radial-gradient(circle at 40% 35%,color-mix(in srgb,var(--c),white 40%),var(--c) 60%,color-mix(in srgb,var(--c),black 40%));
     box-shadow:0 0 0 2px rgba(255,255,255,.18)}
 
+  .stone{border-radius:50%;object-fit:cover;display:block;flex-shrink:0;border:2px solid rgba(214,167,58,.55);box-shadow:0 8px 22px rgba(0,0,0,.6),0 0 18px rgba(245,211,58,.12);background:#000}
   .hero{padding:70px 0 60px;text-align:center}
   .hero h1{font-size:clamp(2.4rem,8vw,4.6rem);line-height:1.1}
   .owner{margin-top:18px}
@@ -75,10 +76,10 @@
   .hero .urdu{font-size:1.3rem;color:var(--gold2);margin:16px 0 6px}
   .hero .tag{color:var(--muted);max-width:640px;margin:10px auto 30px}
   .hero-gems{display:flex;justify-content:center;margin:34px 0 10px}
-  .hero-gems .gem{width:110px;height:110px;margin:0 -14px;animation:float 3.5s ease-in-out infinite}
-  .hero-gems .gem:nth-child(2){animation-delay:.4s;transform:translateY(10px)}
-  .hero-gems .gem:nth-child(3){animation-delay:.8s}
-  .hero-gems .gem:nth-child(4){animation-delay:1.2s}
+  .hero-gems .stone{width:110px;height:110px;margin:0 -10px;animation:float 3.5s ease-in-out infinite}
+  .hero-gems .stone:nth-child(2){animation-delay:.4s;transform:translateY(10px)}
+  .hero-gems .stone:nth-child(3){animation-delay:.8s}
+  .hero-gems .stone:nth-child(4){animation-delay:1.2s}
   @keyframes float{50%{translate:0 -12px}}
 
   .btn{display:inline-block;padding:13px 30px;border-radius:40px;font-weight:600;transition:.3s;margin:6px}
@@ -105,7 +106,7 @@
   .birth{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
   .bs{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 10px;text-align:center;transition:.3s}
   .bs:hover{transform:translateY(-5px);border-color:var(--gold)}
-  .bs .gem{width:70px;height:70px;margin:0 auto 12px}
+  .bs .stone{width:84px;height:84px;margin:0 auto 12px}
   .bs b{display:block;font-family:'Cinzel',serif;letter-spacing:1px;font-size:.85rem}
   .bs span{color:var(--gold2);font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600}
 
@@ -129,7 +130,7 @@
 
   .about{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center}
   .about-box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:40px 20px;text-align:center}
-  .about-box .gem{width:130px;height:130px;margin:0 auto 18px}
+  .about-box .stone{width:140px;height:140px;margin:0 auto 18px}
   .about-box h3{font-size:1.9rem}
   .about-box p{color:var(--gold2)}
   .about p.txt{color:var(--muted);margin-bottom:14px}
@@ -150,7 +151,7 @@
     .menu.open{display:flex}
     .burger{display:block}
     .about{grid-template-columns:1fr}
-    .hero-gems .gem{width:80px;height:80px;margin:0 -8px}
+    .hero-gems .stone{width:80px;height:80px;margin:0 -6px}
     .logo{font-size:1.1rem}
   }
   /* "Aapka Pathar Kaun Sa Hai?" finder */
@@ -165,7 +166,7 @@
   .fgo{width:100%;padding:14px;border:0;border-radius:14px;font-weight:700;font-size:1.05rem;cursor:pointer;font-family:inherit;background:linear-gradient(90deg,var(--green2),var(--green3));color:#fff;box-shadow:0 6px 20px rgba(24,160,74,.35)}
   .fres{margin-top:20px}
   .rcard{display:flex;gap:16px;align-items:center;background:#070b08;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
-  .rcard .gem{width:72px;height:72px}
+  .rcard .stone{width:76px;height:76px}
   .rcard h4{font-family:'Cinzel',serif;color:var(--yellow);font-size:.8rem;letter-spacing:1px}
   .rcard h3{font-size:1.45rem;line-height:1.2}
   .rcard p{color:var(--muted);font-size:.88rem}
@@ -211,10 +212,10 @@
     <h1 class="gold-text">Mushtri Gemstone</h1>
     <hr class="gold-line" style="width:70%;margin:16px auto 0">
     <div class="hero-gems">
-      <div class="gem" style="--c:#d1121b"></div>
-      <div class="gem" style="--c:#1f4fd8"></div>
-      <div class="gem" style="--c:#c98be0"></div>
-      <div class="gem" style="--c:#f0a50e"></div>
+      <img class="stone" src="stones/t/ruby.jpg" alt="Ruby (Yaqoot)">
+      <img class="stone" src="stones/t/blue-sapphire.jpg" alt="Blue Sapphire (Neelam)">
+      <img class="stone" src="stones/t/emerald.jpg" alt="Emerald (Zamurrad)">
+      <img class="stone" src="stones/t/yellow-sapphire.jpg" alt="Yellow Sapphire (Pukhraj)">
     </div>
     <div class="owner">
       <h2>Muhammad Afroz</h2>
@@ -280,7 +281,7 @@
 
 <section id="collection">
   <div class="wrap">
-    <div class="title"><h2 class="gold-text">Our Collection</h2><p>Apna pathar chuniye</p><hr class="gold-line"></div>
+    <div class="title"><h2 class="gold-text">Our Collection</h2><p>Apna pathar chuniye</p><p style="font-size:.78rem;color:var(--muted)">Tasveerein namoone ke liye hain · asli pathar ki photo, video aur certificate WhatsApp par</p><hr class="gold-line"></div>
     <div class="filters" id="filters"></div>
     <div class="grid" id="grid"></div>
   </div>
@@ -289,7 +290,7 @@
 <section id="about">
   <div class="wrap about">
     <div class="about-box">
-      <div class="gem" style="--c:#13a04a"></div>
+      <img class="stone" src="stones/t/emerald.jpg" alt="Emerald">
       <h3 class="gold-text">Muhammad Afroz</h3>
       <p>Owner &amp; Gemologist</p>
     </div>
@@ -325,23 +326,23 @@
 const WHATSAPP = "923251556666";
 
 const birthstones = [
-  ["January","Garnet","#9e1424"], ["February","Amethyst","#7b3fb8"], ["March","Aquamarine","#6cc4e8"],
-  ["April","Diamond","#dfe8f2"],  ["May","Emerald","#14a04b"],       ["June","Pearl","#efe6d6"],
-  ["July","Ruby","#d1121b"],      ["August","Peridot","#8cc63f"],    ["September","Sapphire","#1f4fd8"],
-  ["October","Tourmaline","#e8457e"], ["November","Citrine","#f0a50e"], ["December","Blue Topaz","#3aa0e0"]
+  ["January","Garnet","garnet"], ["February","Amethyst","amethyst"], ["March","Aquamarine","aquamarine"],
+  ["April","Diamond","diamond"],  ["May","Emerald","emerald"],       ["June","Pearl","pearl"],
+  ["July","Ruby","ruby"],         ["August","Peridot","peridot"],    ["September","Sapphire","blue-sapphire"],
+  ["October","Opal","opal"],      ["November","Citrine","citrine"],  ["December","Turquoise","turquoise"]
 ];
 
 /* APNE PATHAR YAHAN EDIT KARO (qeematein abhi sirf misaal hain) */
 const products = [
-  { name:"Feroza",   urdu:"فیروزہ", type:"Feroza",   meta:"Turquoise · Irani · 6.5 carat",  price:"Rs 8,500",  color:"#2bb5b0", img:"" },
-  { name:"Yaqoot",   urdu:"یاقوت",  type:"Yaqoot",   meta:"Ruby · Burma · 3.2 carat",       price:"Rs 25,000", color:"#d1121b", img:"" },
-  { name:"Neelam",   urdu:"نیلم",   type:"Neelam",   meta:"Blue Sapphire · Ceylon",         price:"Rs 40,000", color:"#1f4fd8", img:"" },
-  { name:"Zamurrad", urdu:"زمرد",   type:"Zamurrad", meta:"Emerald · Swat · 4 carat",       price:"Rs 30,000", color:"#14a04b", img:"" },
-  { name:"Pukhraj",  urdu:"پکھراج", type:"Pukhraj",  meta:"Yellow Sapphire · 5 carat",      price:"Rs 35,000", color:"#f0a50e", img:"" },
-  { name:"Aqeeq",    urdu:"عقیق",   type:"Aqeeq",    meta:"Yemeni · Red",                   price:"Rs 3,500",  color:"#b5361c", img:"" },
-  { name:"Diamond",  urdu:"ہیرا",   type:"Diamond",  meta:"Natural · Certified",            price:"On Request",color:"#dfe8f2", img:"" },
-  { name:"Durr-e-Najaf", urdu:"در نجف", type:"Others", meta:"Natural · Clear",              price:"Rs 5,000",  color:"#e9eef5", img:"" },
-  { name:"Lahsunia", urdu:"لہسنیا", type:"Others",   meta:"Cat's Eye · 4.5 carat",          price:"Rs 12,000", color:"#a88a3c", img:"" },
+  { name:"Feroza",   urdu:"فیروزہ", type:"Feroza",   meta:"Turquoise · Irani · 6.5 carat",  price:"Rs 8,500",  color:"#2bb5b0", img:"stones/turquoise.jpg" },
+  { name:"Yaqoot",   urdu:"یاقوت",  type:"Yaqoot",   meta:"Ruby · Burma · 3.2 carat",       price:"Rs 25,000", color:"#d1121b", img:"stones/ruby.jpg" },
+  { name:"Neelam",   urdu:"نیلم",   type:"Neelam",   meta:"Blue Sapphire · Ceylon",         price:"Rs 40,000", color:"#1f4fd8", img:"stones/blue-sapphire.jpg" },
+  { name:"Zamurrad", urdu:"زمرد",   type:"Zamurrad", meta:"Emerald · Swat · 4 carat",       price:"Rs 30,000", color:"#14a04b", img:"stones/emerald.jpg" },
+  { name:"Pukhraj",  urdu:"پکھراج", type:"Pukhraj",  meta:"Yellow Sapphire · 5 carat",      price:"Rs 35,000", color:"#f0a50e", img:"stones/yellow-sapphire.jpg" },
+  { name:"Aqeeq",    urdu:"عقیق",   type:"Aqeeq",    meta:"Yemeni · Red",                   price:"Rs 3,500",  color:"#b5361c", img:"stones/aqeeq.jpg" },
+  { name:"Diamond",  urdu:"ہیرا",   type:"Diamond",  meta:"Natural · Certified",            price:"On Request",color:"#dfe8f2", img:"stones/diamond.jpg" },
+  { name:"Durr-e-Najaf", urdu:"در نجف", type:"Others", meta:"Natural · Clear",              price:"Rs 5,000",  color:"#e9eef5", img:"stones/durr-e-najaf.jpg" },
+  { name:"Lahsunia", urdu:"لہسنیا", type:"Others",   meta:"Cat's Eye · 4.5 carat",          price:"Rs 12,000", color:"#a88a3c", img:"stones/cats-eye.jpg" },
 ];
 
 const wa = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
@@ -350,7 +351,7 @@ document.getElementById("yr").textContent = new Date().getFullYear();
 
 document.getElementById("birth").innerHTML = birthstones.map(([m,s,c]) => `
   <a class="bs" target="_blank" href="${wa(`Assalam o Alaikum, mujhe ${m} ka birthstone (${s}) chahiye.`)}">
-    <div class="gem" style="--c:${c}"></div><b>${m.toUpperCase()}</b><span>${s}</span>
+    <img class="stone" loading="lazy" src="stones/t/${c}.jpg" alt="${s}"><b>${m.toUpperCase()}</b><span>${s}</span>
   </a>`).join("");
 
 const grid = document.getElementById("grid");
@@ -392,13 +393,13 @@ document.querySelectorAll(".menu a").forEach(a => a.onclick = () => document.que
    Astronomy: Meeus low-precision Sun/Moon (~0.3 deg) and the standard ascendant formula. */
 (function(){
 const PL = {
-  mars:   {n:"Mirreekh (Mars)",   st:"Moonga",  en:"Red Coral",       ur:"مونگا",  c:"#d2452c", work:["Army / Police","Engineering","Sports","Surgery / Medical","Property","Machinery"]},
-  venus:  {n:"Zohra (Venus)",     st:"Heera / Opal", en:"Diamond / Opal", ur:"ہیرا", c:"#e8eef5", work:["Fashion / Design","Jewellery","Arts / Music","Beauty / Cosmetics","Hotel / Food","Media"]},
-  mercury:{n:"Utarid (Mercury)",  st:"Zamurrad (Panna)", en:"Emerald", ur:"زمرد", c:"#14a04b", work:["Business / Trading","Accounts / Banking","IT / Computer","Writing / Teaching","Marketing","Media"]},
-  moon:   {n:"Qamar (Moon)",      st:"Moti",    en:"Pearl",           ur:"موتی",   c:"#efe6d6", work:["Nursing / Care","Food / Restaurant","Travel / Shipping","Public Dealing","Dairy / Water work","Hospitality"]},
-  sun:    {n:"Shams (Sun)",       st:"Yaqoot (Manik)", en:"Ruby",     ur:"یاقوت",  c:"#d1121b", work:["Government Job","Leadership / Management","Politics / Admin","Medicine","Own Business","Gold Trade"]},
-  jupiter:{n:"Mushtari (Jupiter)",st:"Pukhraj", en:"Yellow Sapphire", ur:"پکھراج", c:"#f0c20e", work:["Teaching / Education","Law / Legal","Finance / Banking","Counselling","Religious Knowledge","Consultancy"]},
-  saturn: {n:"Zuhal (Saturn)",    st:"Neelam",  en:"Blue Sapphire",   ur:"نیلم",   c:"#1f4fd8", work:["Property / Construction","Mining / Oil","Agriculture","Research","Industry / Factory","Old goods / Iron"]}
+  mars:   {n:"Mirreekh (Mars)",   st:"Moonga",  en:"Red Coral",       ur:"مونگا",  c:"red-coral", work:["Army / Police","Engineering","Sports","Surgery / Medical","Property","Machinery"]},
+  venus:  {n:"Zohra (Venus)",     st:"Heera / Opal", en:"Diamond / Opal", ur:"ہیرا", c:"diamond", work:["Fashion / Design","Jewellery","Arts / Music","Beauty / Cosmetics","Hotel / Food","Media"]},
+  mercury:{n:"Utarid (Mercury)",  st:"Zamurrad (Panna)", en:"Emerald", ur:"زمرد", c:"emerald", work:["Business / Trading","Accounts / Banking","IT / Computer","Writing / Teaching","Marketing","Media"]},
+  moon:   {n:"Qamar (Moon)",      st:"Moti",    en:"Pearl",           ur:"موتی",   c:"pearl", work:["Nursing / Care","Food / Restaurant","Travel / Shipping","Public Dealing","Dairy / Water work","Hospitality"]},
+  sun:    {n:"Shams (Sun)",       st:"Yaqoot (Manik)", en:"Ruby",     ur:"یاقوت",  c:"ruby", work:["Government Job","Leadership / Management","Politics / Admin","Medicine","Own Business","Gold Trade"]},
+  jupiter:{n:"Mushtari (Jupiter)",st:"Pukhraj", en:"Yellow Sapphire", ur:"پکھراج", c:"yellow-sapphire", work:["Teaching / Education","Law / Legal","Finance / Banking","Counselling","Religious Knowledge","Consultancy"]},
+  saturn: {n:"Zuhal (Saturn)",    st:"Neelam",  en:"Blue Sapphire",   ur:"نیلم",   c:"blue-sapphire", work:["Property / Construction","Mining / Oil","Agriculture","Research","Industry / Factory","Old goods / Iron"]}
 };
 const SIGNS = [ // English, Hindi, Urdu burj, lord, element
   ["Aries","Mesh","حمل","mars","fire"],["Taurus","Vrishabh","ثور","venus","earth"],["Gemini","Mithun","جوزا","mercury","air"],
@@ -408,9 +409,9 @@ const SIGNS = [ // English, Hindi, Urdu burj, lord, element
 ];
 const BURJ_ROMAN = ["Hamal","Saur","Jauza","Sartan","Asad","Sumbula","Meezan","Aqrab","Qaus","Jadi","Dalw","Hoot"];
 const TRAIT = {fire:"Josh, himmat aur leadership", earth:"Mehnat, sabr aur bharosa", air:"Zehanat, baat-cheet aur naye khayal", water:"Jazbaat, hamdardi aur gehri soch"};
-const BIRTH = [["January","Garnet","#9e1424"],["February","Amethyst","#7b3fb8"],["March","Aquamarine","#6cc4e8"],["April","Diamond","#dfe8f2"],
-  ["May","Emerald (Zamurrad)","#14a04b"],["June","Pearl (Moti)","#efe6d6"],["July","Ruby (Yaqoot)","#d1121b"],["August","Peridot","#8cc63f"],
-  ["September","Sapphire (Neelam)","#1f4fd8"],["October","Opal / Tourmaline","#e8457e"],["November","Topaz / Citrine","#f0a50e"],["December","Turquoise (Feroza)","#2bb5b0"]];
+const BIRTH = [["January","Garnet","garnet"],["February","Amethyst","amethyst"],["March","Aquamarine","aquamarine"],["April","Diamond","diamond"],
+  ["May","Emerald (Zamurrad)","emerald"],["June","Pearl (Moti)","pearl"],["July","Ruby (Yaqoot)","ruby"],["August","Peridot","peridot"],
+  ["September","Sapphire (Neelam)","blue-sapphire"],["October","Opal","opal"],["November","Citrine","citrine"],["December","Turquoise (Feroza)","turquoise"]];
 const CITIES = [["Karachi",24.86,67.01,5],["Lahore",31.55,74.34,5],["Islamabad",33.69,73.05,5],["Rawalpindi",33.60,73.04,5],
   ["Faisalabad",31.42,73.08,5],["Multan",30.16,71.52,5],["Hyderabad",25.40,68.37,5],["Peshawar",34.01,71.58,5],["Quetta",30.18,66.98,5],
   ["Sialkot",32.49,74.53,5],["Gujranwala",32.16,74.19,5],["Sukkur",27.70,68.86,5],["Bahawalpur",29.40,71.68,5],["Sargodha",32.08,72.67,5],
@@ -432,7 +433,7 @@ function westernSign(m, d){ // tropical sun sign by date
 }
 function stoneCard(title, sign, extra){
   const p = PL[SIGNS[sign][3]];
-  return `<div class="rcard"><div class="gem" style="--c:${p.c}"></div><div>
+  return `<div class="rcard"><img class="stone" src="stones/t/${p.c}.jpg" alt="${p.en}"><div>
     <h4>${title}</h4><h3 class="gold-text">${p.st} <span class="ur">${p.ur}</span></h3>
     <p>${p.en} · Hakim sayyara: ${p.n}${extra?`<br>${extra}`:""}</p></div></div>`;
 }
@@ -440,7 +441,7 @@ function dob1(){
   const v = $("dob1").value; if(!v){ $("res1").innerHTML = "<p class='fnote'>Pehle date of birth likhein.</p>"; return; }
   const [y,m,d] = v.split("-").map(Number), b = BIRTH[m-1], s = westernSign(m,d), S = SIGNS[s];
   $("res1").innerHTML = `
-    <div class="rcard"><div class="gem" style="--c:${b[2]}"></div><div><h4>BIRTHSTONE · ${b[0].toUpperCase()}</h4>
+    <div class="rcard"><img class="stone" src="stones/t/${b[2]}.jpg" alt="${b[1]}"><div><h4>BIRTHSTONE · ${b[0].toUpperCase()}</h4>
       <h3 class="gold-text">${b[1]}</h3><p>Aap ke paidaish ke mahine ka pathar</p></div></div>
     ${stoneCard(`AAP KA BURJ: ${BURJ_ROMAN[s].toUpperCase()} (${S[0]})`, s, `<span class="ur">برج ${S[2]}</span> · Mizaaj: ${TRAIT[S[4]]}`)}
     <p class="fnote">Zyada sahih zaicha ke liye <b>"Zaicha / Kundli"</b> tab mein birth time aur shehar bhi daalein.</p>
