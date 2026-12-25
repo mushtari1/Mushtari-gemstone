@@ -1,7 +1,7 @@
 {
- "name": "Mushtri Gemstone",
- "short_name": "Mushtri Gems",
- "description": "Mushtri Gemstone: natural gemstones and fine jewelry. Apna pathar dekhein (Date of Birth) aur Zaicha banayein.",
+ "name": "Mushtari Gemstone",
+ "short_name": "Mushtari Gems",
+ "description": "Mushtari Gemstone: natural gemstones and fine jewelry. Apna pathar dekhein (Date of Birth) aur Zaicha banayein.",
  "start_url": "/?source=app",
  "scope": "/",
  "display": "standalone",
