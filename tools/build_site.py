@@ -426,8 +426,9 @@ def home():
 <a class="btn btn-tan" href="#gemstones">Gemstones Dekhein</a><a class="btn btn-wa" href="{wa("Assalam o Alaikum, Mushtari Gemstone, mujhe pathar ka mashwara chahiye.")}" target="_blank" rel="noopener">WhatsApp par Order</a>
 <a class="btn btn-line" href="#mystone">Aapka Pathar Kaun Sa Hai?</a>
 </div></section>
-<section style="padding:26px 0 6px"><div class="wrap" style="max-width:460px">
-<video class="hv" src="media/hero.mp4" poster="media/hero.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Mushtari Gemstone ke asli pathar"></video>
+<section id="pehchan-video" style="padding:30px 0 6px"><div class="wrap" style="max-width:460px">
+<div class="h2" style="margin-bottom:14px"><h2>Asli Pathar ki Pehchan</h2><div class="orn"><i></i>{DIAMOND}<i></i></div><p>Roshni, wazan, gem tester aur lab report: har pathar ki jaanch</p></div>
+<video class="hv" src="media/hero.mp4?v=2" poster="media/hero.jpg?v=2" autoplay muted loop playsinline controls preload="metadata" aria-label="Asli pathar ki pehchan: Mushtari Gemstone ki jaanch"></video>
 </div></section>
 <section style="padding:20px 0"><div class="wrap" style="max-width:820px;text-align:center">
 <h2 class="bigh">Buy Natural Gemstones in <span>Pakistan</span> and Custom <span>Rings</span></h2>
