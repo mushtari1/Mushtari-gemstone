@@ -1,0 +1,29 @@
+<div id="app-install-help" onclick="if(event.target===this)this.style.display='none'">
+  <div class="box">
+    <img src="/icon-192.png" alt="">
+    <div class="gold-text" style="font-family:'Cinzel',serif;font-weight:800;font-size:1.05rem;margin-bottom:8px">📲 Mushtari Gemstone App</div>
+    <div id="app-install-steps"></div>
+    <button type="button" class="btn btn-gold" style="margin-top:12px" onclick="document.getElementById('app-install-help').style.display='none'">Theek Hai</button>
+  </div>
+</div>
+<script>
+(function(){
+  var deferred=null;
+  var standalone=window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
+  function hide(){document.querySelectorAll('.app-install-btn').forEach(function(b){b.style.display='none';});}
+  function ev(n,p){try{if(window.gtag)gtag('event',n,p||{});}catch(e){}}
+  if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
+  if(standalone){hide();ev('app_open',{source:'installed_app'});}
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;});
+  window.addEventListener('appinstalled',function(){hide();deferred=null;ev('app_installed');});
+  window.installMushtriApp=function(){
+    ev('app_install_click');
+    if(deferred){deferred.prompt();deferred.userChoice.finally(function(){deferred=null;});return;}
+    var ios=/iPhone|iPad|iPod/i.test(navigator.userAgent),steps;
+    if(ios) steps='<b>iPhone / iPad (Safari):</b><br>1️⃣ Neeche <b>Share ⬆️</b> button dabayein<br>2️⃣ <b>"Add to Home Screen"</b> chunein<br>3️⃣ Upar <b>"Add"</b> dabayein ✅';
+    else steps='<b>Android (Chrome):</b><br>1️⃣ Upar kone mein <b>⋮</b> (3 dots) dabayein<br>2️⃣ <b>"Install app"</b> ya <b>"Add to Home screen"</b> chunein<br>3️⃣ <b>"Install"</b> dabayein ✅<br><br><span style="color:#94a3b8;font-size:.8rem">Instagram/Facebook ke andar khuli ho to pehle ⋮ se "Open in Chrome" karein.</span>';
+    document.getElementById('app-install-steps').innerHTML=steps;
+    document.getElementById('app-install-help').style.display='flex';
+  };
+})();
+</script>
