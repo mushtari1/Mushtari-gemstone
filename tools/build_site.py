@@ -222,6 +222,52 @@ footer .copy{text-align:center;border-top:1px solid #333;margin-top:24px;padding
 .hsearch input{flex:1;border:0;outline:none;font:inherit}
 .stock{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stock img{border-radius:12px;aspect-ratio:1;object-fit:cover;width:100%}
 @media(min-width:900px){.stock{grid-template-columns:repeat(6,1fr)}}
+  /* Rotating Mushtari (Jupiter) on both sides of the hero gems (user 2026-12-18, like the Trader site) */
+  .hero{overflow-x:clip}
+  .jup-row{display:flex;align-items:center;justify-content:center;gap:18px;margin:34px 0 10px}
+  .jup-row .gems{margin:0}
+  .jup-wing{display:flex;flex-direction:column;align-items:center;flex:0 0 auto}
+  .jup-stage{position:relative;width:136px;height:136px;display:flex;align-items:center;justify-content:center}
+  .jup-sphere{width:80px;height:80px;border-radius:50%;position:relative;z-index:2;
+    background:repeating-linear-gradient(-18deg,#78350f 0px,#d97706 8px,#fef3c7 14px,#b45309 21px,#f59e0b 28px);
+    box-shadow:inset -10px -8px 18px rgba(0,0,0,.88),0 0 30px rgba(245,158,11,.75);
+    animation:jupFloat 4s ease-in-out infinite alternate,jupBands 8s linear infinite}
+  .jup-sphere::after{content:'';position:absolute;width:18px;height:11px;border-radius:50%;background:#9a2d12;left:46%;top:58%;opacity:.85;box-shadow:0 0 4px #7c2d12}
+  .jup-orbit{position:absolute;width:128px;height:128px;border-radius:50%;border:2px dashed rgba(251,191,36,.75);animation:jupCW 10s linear infinite;z-index:1}
+  .jup-orbit::after{content:'';position:absolute;top:-5px;left:50%;width:11px;height:11px;border-radius:50%;background:#fde047;box-shadow:0 0 14px #f59e0b}
+  .jup-wing.right .jup-orbit{border-color:rgba(24,160,74,.8);animation:jupCCW 9s linear infinite}
+  .jup-wing.right .jup-orbit::after{top:auto;bottom:-5px;background:#4ade80;box-shadow:0 0 14px #18a04a}
+  .jup-wing.right .jup-sphere{animation:jupFloat 4.5s ease-in-out infinite alternate-reverse,jupBands 8s linear infinite reverse}
+  .jup-halo{position:absolute;width:136px;height:40px;border-radius:50%;border:3px solid rgba(245,158,11,.85);transform:rotate(-22deg);z-index:3;pointer-events:none;box-shadow:0 0 16px rgba(245,158,11,.55)}
+  .jup-wing.right .jup-halo{transform:rotate(22deg)}
+  .jup-label-old{font-family:'Cinzel',serif;font-weight:800;font-size:.8rem;color:var(--gold2);letter-spacing:1.5px;margin-top:4px}
+  .jup-ur-old{font-family:'Noto Nastaliq Urdu',serif;font-size:.8rem;color:var(--yellow);line-height:1.9}
+  @keyframes jupFloat{0%{transform:translateY(-3px) rotate(0deg)}100%{transform:translateY(4px) rotate(8deg)}}
+  @keyframes jupBands{0%{background-position:0 0}100%{background-position:64px 0}}
+  @keyframes jupCW{100%{transform:rotate(360deg)}}
+  @keyframes jupCCW{100%{transform:rotate(-360deg)}}
+  @media(max-width:760px){
+    .jup-row{gap:2px}
+    .jup-stage{transform:scale(.55);margin:-30px}
+    .jup-row .gems .stone{width:62px;height:62px;margin:0 -6px}
+    .jup-label-old{font-size:.6rem;letter-spacing:.5px;margin-top:0}
+    .jup-ur-old{font-size:.65rem}
+  }
+  .ann{background:linear-gradient(90deg,#0f5a2a,#14783a,#0f5a2a);color:#f6dc8a;text-align:center;font-size:.74rem;padding:6px 8px;letter-spacing:.3px}
+.kick{font-family:'Cinzel',serif;color:#d4a73a;font-size:.72rem;letter-spacing:3px;margin-bottom:8px}
+.orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:10px auto}.orn i{display:block;width:70px;height:1px;background:linear-gradient(90deg,transparent,#d4a73a)}
+.orn i:last-child{transform:scaleX(-1)}.orn svg{width:26px;height:20px}
+.owner{margin:4px 0 16px}.owner b{display:block;font-family:'Cinzel',serif;font-size:1.25rem;color:#fff}.owner span{color:#d4a73a;font-size:.85rem;letter-spacing:2px}
+.trust .ti{display:flex;width:44px;height:44px;border-radius:50%;background:#111;margin:0 auto 6px;align-items:center;justify-content:center}
+.trust .ti svg{width:22px;height:22px;fill:none;stroke:#d4a73a;stroke-width:1.7;stroke-linejoin:round}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.steps div{border:1px solid #3a3222;border-radius:14px;padding:20px;text-align:center}.steps em{display:inline-flex;width:38px;height:38px;border-radius:50%;background:#d4a73a;color:#111;font-style:normal;font-weight:700;align-items:center;justify-content:center;margin-bottom:8px}
+.steps b{display:block;color:#f6dc8a}.steps p{color:#bbb;font-size:.88rem}
+footer .logo{display:inline-flex}
+.hero .jup-row{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px 0}
+.hero .jup-row .gems{margin:0}
+.jup-label{font-family:'Cinzel',serif;font-weight:800;font-size:.75rem;color:#f6dc8a;letter-spacing:1.5px;margin-top:4px}.jup-ur{font-family:'Noto Nastaliq Urdu',serif;font-size:.78rem;color:#f5d33a;line-height:1.9}
+@media(max-width:760px){.hero .gems img{width:60px;height:60px;margin:0 -6px}.hero .gems img.xs{display:none}.hero .jup-row{gap:0}}
 .crumb{font-size:.82rem;color:var(--muted);padding:14px 0}.crumb a{color:var(--tan2)}
 .sp{display:grid;grid-template-columns:1fr;gap:26px;align-items:start}
 @media(min-width:850px){.sp{grid-template-columns:420px 1fr}}
@@ -298,7 +344,7 @@ def drawer(base):
 </div></div>'''
 
 def header(base):
-    return f'''<header class="top"><div class="wrap">
+    return f'''<div class="ann">✦ Asli pathar · Photo + Video order se pehle · Poore Pakistan mein delivery · WhatsApp {PHONE} ✦</div><header class="top"><div class="wrap">
 <button class="ibtn" id="mbtn" aria-label="Menu">{ICO["menu"]}</button>
 <a class="logo" href="{base}" aria-label="Mushtari Gemstone home">{DIAMOND}<span><b>MUSHTARI</b><small>GEMSTONE</small></span></a>
 <nav class="dnav"><a href="{base}#gemstones">Gemstones</a><a href="{base}#mystone">Aapka Pathar</a><a href="{base}#birthstones">Birthstones</a><a href="{base}#about">About</a><a href="{base}#contact">Contact</a></nav>
@@ -309,7 +355,7 @@ def footer(base):
     gl = "".join(f'<a href="{link(s["slug"], base)}">{E(s["en"])}</a>' for s in STONES[:9])
     gl2 = "".join(f'<a href="{link(s["slug"], base)}">{E(s["en"])}</a>' for s in STONES[9:])
     return f'''<footer><div class="wrap"><div class="fc">
-<div><h4>Mushtari Gemstone</h4><p>Natural gemstones aur fine jewelry. Muhammad Afroz, Owner &amp; Gemologist.</p>
+<div><a class="logo" href="{base}" style="margin-bottom:10px">{DIAMOND}<span><b>MUSHTARI</b><small>GEMSTONE</small></span></a><p>Natural gemstones aur fine jewelry. Muhammad Afroz, Owner &amp; Gemologist.</p>
 <a href="tel:+{WA}">📞 {PHONE}</a><a href="mailto:{EMAIL}">✉️ {EMAIL}</a>
 <a href="https://www.instagram.com/mushtarigems" target="_blank" rel="noopener">Instagram @mushtarigems</a>
 <a href="https://facebook.com/MushtriGemstone" target="_blank" rel="noopener">Facebook @MushtriGemstone</a>
@@ -373,9 +419,10 @@ def home():
     body = f'''</head><body>
 {header("/")}{drawer("/")}
 <section class="hero"><div class="wrap">
-<h1>Natural Gemstones in Pakistan</h1><div class="ur">اصلی پتھر، بھروسے کے ساتھ</div>
-<p>Aqeeq, Feroza, Neelam, Yaqoot, Zamurrad, Pukhraj aur bohat se qudrati pathar. Muhammad Afroz (Owner &amp; Gemologist) khud har pathar check karte hain.</p>
-<div class="gems"><img src="stones/t/ruby.jpg" alt="Ruby Yaqoot"><img src="stones/t/blue-sapphire.jpg" alt="Blue Sapphire Neelam"><img src="stones/t/emerald.jpg" alt="Emerald Zamurrad"><img src="stones/t/turquoise.jpg" alt="Feroza Turquoise"><img src="stones/t/yellow-sapphire.jpg" alt="Pukhraj Yellow Sapphire"></div>
+<div class="kick">EST. MUSHTARI · NATURAL GEMSTONES</div><h1>Natural Gemstones in Pakistan</h1><div class="orn"><i></i>{DIAMOND}<i></i></div><div class="ur">اصلی پتھر، بھروسے کے ساتھ</div>
+<p>Aqeeq, Feroza, Neelam, Yaqoot, Zamurrad, Pukhraj aur bohat se qudrati pathar, har pathar khud jaanch kar.</p>
+<div class="jup-row"><div class="jup-wing left" aria-hidden="true"><div class="jup-stage"><div class="jup-orbit"></div><div class="jup-sphere"></div><div class="jup-halo"></div></div><span class="jup-label">♃ MUSHTARI</span><span class="jup-ur">مشتری</span></div><div class="gems"><img class="xs" src="stones/t/ruby.jpg" alt="Ruby Yaqoot"><img src="stones/t/blue-sapphire.jpg" alt="Blue Sapphire Neelam"><img class="mid" src="stones/t/emerald.jpg" alt="Emerald Zamurrad"><img src="stones/t/turquoise.jpg" alt="Feroza Turquoise"><img class="xs" src="stones/t/yellow-sapphire.jpg" alt="Pukhraj Yellow Sapphire"></div><div class="jup-wing right" aria-hidden="true"><div class="jup-stage"><div class="jup-orbit"></div><div class="jup-sphere"></div><div class="jup-halo"></div></div><span class="jup-label">JUPITER ♃</span><span class="jup-ur">مشتری</span></div></div>
+<div class="owner"><b>Muhammad Afroz</b><span>Owner &amp; Gemologist</span></div>
 <a class="btn btn-tan" href="#gemstones">Gemstones Dekhein</a><a class="btn btn-wa" href="{wa("Assalam o Alaikum, Mushtari Gemstone, mujhe pathar ka mashwara chahiye.")}" target="_blank" rel="noopener">WhatsApp par Order</a>
 <a class="btn btn-line" href="#mystone">Aapka Pathar Kaun Sa Hai?</a>
 </div></section>
@@ -388,9 +435,14 @@ def home():
 <form class="hsearch" action="/" onsubmit="return goSearch(this)"><input name="q" placeholder="Pathar talash karein: Feroza, Neelam, Aqeeq..." aria-label="Search">{ICO["search"]}</form>
 <div class="chips" style="margin-top:12px"><span>Pakistan Delivery</span><span>Verified Gemstones</span><span>Photo + Video before order</span></div>
 </div></section>
-<div class="wrap"><div class="trust"><div><b>100% Natural</b>Qudrati pathar</div><div><b>Certificate</b>Lab report ki rehnumai</div><div><b>Custom Rings</b>Apni pasand ka design</div><div><b>Delivery</b>Poore Pakistan mein</div></div></div>
+<div class="wrap"><div class="trust">
+<div><span class="ti"><svg viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21 8 9l4-6 4 6z"/></svg></span><b>100% Natural</b>Qudrati pathar</div>
+<div><span class="ti"><svg viewBox="0 0 24 24"><path d="M6 2h9l4 4v16H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg></span><b>Certificate</b>Lab report ki rehnumai</div>
+<div><span class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="15" r="6"/><path d="m9 4 3 5 3-5z"/></svg></span><b>Custom Rings</b>Apni pasand ka design</div>
+<div><span class="ti"><svg viewBox="0 0 24 24"><path d="M2 7h12v9H2zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><b>Delivery</b>Poore Pakistan mein</div>
+</div></div>
 <section id="gemstones"><div class="wrap">
-<div class="h2"><h2>All Gemstones</h2><p class="ur">تمام پتھر</p><p>Pathar par click karein: us ki pehchan, rang, sakhti aur asli nakli ka farq.</p></div>
+<div class="h2"><h2>All Gemstones</h2><div class="orn"><i></i>{DIAMOND}<i></i></div><p class="ur">تمام پتھر</p><p>Pathar par click karein: us ki pehchan, rang, sakhti aur asli nakli ka farq.</p></div>
 <div class="chips" style="margin-bottom:24px"><a href="#gemstones" onclick="pick('');return false">All</a>{colors}</div>
 <div class="gridS" id="gridS">{cards}</div>
 <p style="text-align:center;font-size:.8rem;color:#888;margin-top:18px">Tasveerein namoone ke liye hain. Asli pathar ki photo, video, wazan aur certificate WhatsApp par. Price: WhatsApp karein.</p>
@@ -406,6 +458,11 @@ def home():
 <p style="text-align:center;margin-top:14px"><a class="btn btn-wa" href="{wa("Assalam o Alaikum, mujhe aap ke stock ke pathar dekhne hain.")}" target="_blank" rel="noopener">Aur Stock WhatsApp par Dekhein</a></p>
 </div></section>
 <section id="faq"><div class="wrap" style="max-width:860px"><div class="h2"><h2>Aam Sawalat (FAQ)</h2></div>{"".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in HOME_FAQ)}</div></section>
+<section id="how" style="background:#111;color:#eee"><div class="wrap"><div class="h2"><h2 style="color:#f6dc8a">Order Kaise Karein</h2><div class="orn"><i></i>{DIAMOND}<i></i></div></div>
+<div class="steps"><div><em>1</em><b>WhatsApp karein</b><p>Pathar ka naam ya apni zaroorat batayein.</p></div>
+<div><em>2</em><b>Photo + Video</b><p>Asli pathar ki photo, video, wazan aur certificate ki maloomat.</p></div>
+<div><em>3</em><b>Pasand aur Design</b><p>Pathar chunein, chahein to angoothi ya pendant ka design.</p></div>
+<div><em>4</em><b>Delivery</b><p>Mehfooz packing ke saath aap ke ghar tak.</p></div></div></div></section>
 <section id="services"><div class="wrap"><div class="h2"><h2>Services</h2></div><div class="cols">
 <div class="box"><h3>🔬 Pathar ki Tasdeeq</h3><p>Pathar ka wazan (carat), origin aur lab certificate ki poori maloomat saaf saaf.</p></div>
 <div class="box"><h3>💍 Custom Ring Design</h3><p>Mardana aur zanana angoothi, pendant aur apni pasand ka design.</p></div>

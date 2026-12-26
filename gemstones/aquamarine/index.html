@@ -86,6 +86,52 @@ footer .copy{text-align:center;border-top:1px solid #333;margin-top:24px;padding
 .hsearch input{flex:1;border:0;outline:none;font:inherit}
 .stock{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stock img{border-radius:12px;aspect-ratio:1;object-fit:cover;width:100%}
 @media(min-width:900px){.stock{grid-template-columns:repeat(6,1fr)}}
+  /* Rotating Mushtari (Jupiter) on both sides of the hero gems (user 2026-12-18, like the Trader site) */
+  .hero{overflow-x:clip}
+  .jup-row{display:flex;align-items:center;justify-content:center;gap:18px;margin:34px 0 10px}
+  .jup-row .gems{margin:0}
+  .jup-wing{display:flex;flex-direction:column;align-items:center;flex:0 0 auto}
+  .jup-stage{position:relative;width:136px;height:136px;display:flex;align-items:center;justify-content:center}
+  .jup-sphere{width:80px;height:80px;border-radius:50%;position:relative;z-index:2;
+    background:repeating-linear-gradient(-18deg,#78350f 0px,#d97706 8px,#fef3c7 14px,#b45309 21px,#f59e0b 28px);
+    box-shadow:inset -10px -8px 18px rgba(0,0,0,.88),0 0 30px rgba(245,158,11,.75);
+    animation:jupFloat 4s ease-in-out infinite alternate,jupBands 8s linear infinite}
+  .jup-sphere::after{content:'';position:absolute;width:18px;height:11px;border-radius:50%;background:#9a2d12;left:46%;top:58%;opacity:.85;box-shadow:0 0 4px #7c2d12}
+  .jup-orbit{position:absolute;width:128px;height:128px;border-radius:50%;border:2px dashed rgba(251,191,36,.75);animation:jupCW 10s linear infinite;z-index:1}
+  .jup-orbit::after{content:'';position:absolute;top:-5px;left:50%;width:11px;height:11px;border-radius:50%;background:#fde047;box-shadow:0 0 14px #f59e0b}
+  .jup-wing.right .jup-orbit{border-color:rgba(24,160,74,.8);animation:jupCCW 9s linear infinite}
+  .jup-wing.right .jup-orbit::after{top:auto;bottom:-5px;background:#4ade80;box-shadow:0 0 14px #18a04a}
+  .jup-wing.right .jup-sphere{animation:jupFloat 4.5s ease-in-out infinite alternate-reverse,jupBands 8s linear infinite reverse}
+  .jup-halo{position:absolute;width:136px;height:40px;border-radius:50%;border:3px solid rgba(245,158,11,.85);transform:rotate(-22deg);z-index:3;pointer-events:none;box-shadow:0 0 16px rgba(245,158,11,.55)}
+  .jup-wing.right .jup-halo{transform:rotate(22deg)}
+  .jup-label-old{font-family:'Cinzel',serif;font-weight:800;font-size:.8rem;color:var(--gold2);letter-spacing:1.5px;margin-top:4px}
+  .jup-ur-old{font-family:'Noto Nastaliq Urdu',serif;font-size:.8rem;color:var(--yellow);line-height:1.9}
+  @keyframes jupFloat{0%{transform:translateY(-3px) rotate(0deg)}100%{transform:translateY(4px) rotate(8deg)}}
+  @keyframes jupBands{0%{background-position:0 0}100%{background-position:64px 0}}
+  @keyframes jupCW{100%{transform:rotate(360deg)}}
+  @keyframes jupCCW{100%{transform:rotate(-360deg)}}
+  @media(max-width:760px){
+    .jup-row{gap:2px}
+    .jup-stage{transform:scale(.55);margin:-30px}
+    .jup-row .gems .stone{width:62px;height:62px;margin:0 -6px}
+    .jup-label-old{font-size:.6rem;letter-spacing:.5px;margin-top:0}
+    .jup-ur-old{font-size:.65rem}
+  }
+  .ann{background:linear-gradient(90deg,#0f5a2a,#14783a,#0f5a2a);color:#f6dc8a;text-align:center;font-size:.74rem;padding:6px 8px;letter-spacing:.3px}
+.kick{font-family:'Cinzel',serif;color:#d4a73a;font-size:.72rem;letter-spacing:3px;margin-bottom:8px}
+.orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:10px auto}.orn i{display:block;width:70px;height:1px;background:linear-gradient(90deg,transparent,#d4a73a)}
+.orn i:last-child{transform:scaleX(-1)}.orn svg{width:26px;height:20px}
+.owner{margin:4px 0 16px}.owner b{display:block;font-family:'Cinzel',serif;font-size:1.25rem;color:#fff}.owner span{color:#d4a73a;font-size:.85rem;letter-spacing:2px}
+.trust .ti{display:flex;width:44px;height:44px;border-radius:50%;background:#111;margin:0 auto 6px;align-items:center;justify-content:center}
+.trust .ti svg{width:22px;height:22px;fill:none;stroke:#d4a73a;stroke-width:1.7;stroke-linejoin:round}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.steps div{border:1px solid #3a3222;border-radius:14px;padding:20px;text-align:center}.steps em{display:inline-flex;width:38px;height:38px;border-radius:50%;background:#d4a73a;color:#111;font-style:normal;font-weight:700;align-items:center;justify-content:center;margin-bottom:8px}
+.steps b{display:block;color:#f6dc8a}.steps p{color:#bbb;font-size:.88rem}
+footer .logo{display:inline-flex}
+.hero .jup-row{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px 0}
+.hero .jup-row .gems{margin:0}
+.jup-label{font-family:'Cinzel',serif;font-weight:800;font-size:.75rem;color:#f6dc8a;letter-spacing:1.5px;margin-top:4px}.jup-ur{font-family:'Noto Nastaliq Urdu',serif;font-size:.78rem;color:#f5d33a;line-height:1.9}
+@media(max-width:760px){.hero .gems img{width:60px;height:60px;margin:0 -6px}.hero .gems img.xs{display:none}.hero .jup-row{gap:0}}
 .crumb{font-size:.82rem;color:var(--muted);padding:14px 0}.crumb a{color:var(--tan2)}
 .sp{display:grid;grid-template-columns:1fr;gap:26px;align-items:start}
 @media(min-width:850px){.sp{grid-template-columns:420px 1fr}}
@@ -101,7 +147,7 @@ table.facts td:first-child{font-weight:600;width:38%;color:#444}
 details{background:#fff;border-radius:10px;padding:12px 16px;margin-bottom:10px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
 summary{font-weight:600;cursor:pointer}details p{color:#555;margin-top:8px;font-size:.92rem}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mushtarigemjewller.com/"}, {"@type": "ListItem", "position": 2, "name": "Gemstones", "item": "https://mushtarigemjewller.com/#gemstones"}, {"@type": "ListItem", "position": 3, "name": "Aquamarine", "item": "https://mushtarigemjewller.com/gemstones/aquamarine/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Aquamarine ka asli pathar kaise pehchanein?", "acceptedAnswer": {"@type": "Answer", "text": "Blue topaz aur glass is se milte julte hain. Gemologist refractometer se asaani se farq bata deta hai."}}, {"@type": "Question", "name": "Aquamarine kitna sakht hota hai?", "acceptedAnswer": {"@type": "Answer", "text": "Mohs scale par 7.5 – 8. Achha mazboot pathar hai; jhatke aur tez chot se bachayein."}}, {"@type": "Question", "name": "Aquamarine kahan se aata hai?", "acceptedAnswer": {"@type": "Answer", "text": "Mashhoor jagahein: Pakistan (Gilgit-Baltistan), Brazil, Nigeria, Madagascar."}}, {"@type": "Question", "name": "Kya Mushtari Gemstone Aquamarine Pakistan mein deliver karta hai?", "acceptedAnswer": {"@type": "Answer", "text": "Ji haan, poore Pakistan mein delivery hoti hai. Photo, video, wazan aur certificate ke liye WhatsApp 0325-1556666 par rabta karein."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Aquamarine (Aquamarine) – pehchan aur maloomat", "image": "https://mushtarigemjewller.com/stones/aquamarine.jpg", "author": {"@type": "Person", "name": "Muhammad Afroz"}, "publisher": {"@type": "Organization", "name": "Mushtari Gemstone", "logo": {"@type": "ImageObject", "url": "https://mushtarigemjewller.com/icon-512.png"}}, "dateModified": "2026-12-26", "mainEntityOfPage": "https://mushtarigemjewller.com/gemstones/aquamarine/"}</script></head><body>
-<header class="top"><div class="wrap">
+<div class="ann">✦ Asli pathar · Photo + Video order se pehle · Poore Pakistan mein delivery · WhatsApp 0325-1556666 ✦</div><header class="top"><div class="wrap">
 <button class="ibtn" id="mbtn" aria-label="Menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 <a class="logo" href="/" aria-label="Mushtari Gemstone home"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="none" stroke="#d4a73a" stroke-width="2.6" stroke-linejoin="round"><path d="M12 2h40l10 14-30 30L2 16z"/><path d="M2 16h60M22 2l-6 14 16 30 16-30-6-14M32 2l-10 14M32 2l10 14"/></g></svg><span><b>MUSHTARI</b><small>GEMSTONE</small></span></a>
 <nav class="dnav"><a href="/#gemstones">Gemstones</a><a href="/#mystone">Aapka Pathar</a><a href="/#birthstones">Birthstones</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
@@ -134,7 +180,7 @@ summary{font-weight:600;cursor:pointer}details p{color:#555;margin-top:8px;font-
 <section><div class="h2"><h2>Aur Pathar</h2></div><div class="gridS"><a class="sc" href="../blue-sapphire/"><span class="circ"><img loading="lazy" src="../../stones/t/blue-sapphire.jpg" alt="Blue Sapphire (Neelam)"></span><span class="lbl">Blue Sapphire (Neelam)</span></a><a class="sc" href="../turquoise/"><span class="circ"><img loading="lazy" src="../../stones/t/turquoise.jpg" alt="Turquoise (Feroza)"></span><span class="lbl">Turquoise (Feroza)</span></a></div></section>
 </main>
 <footer><div class="wrap"><div class="fc">
-<div><h4>Mushtari Gemstone</h4><p>Natural gemstones aur fine jewelry. Muhammad Afroz, Owner &amp; Gemologist.</p>
+<div><a class="logo" href="/" style="margin-bottom:10px"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="none" stroke="#d4a73a" stroke-width="2.6" stroke-linejoin="round"><path d="M12 2h40l10 14-30 30L2 16z"/><path d="M2 16h60M22 2l-6 14 16 30 16-30-6-14M32 2l-10 14M32 2l10 14"/></g></svg><span><b>MUSHTARI</b><small>GEMSTONE</small></span></a><p>Natural gemstones aur fine jewelry. Muhammad Afroz, Owner &amp; Gemologist.</p>
 <a href="tel:+923251556666">📞 0325-1556666</a><a href="mailto:mushtrigemstone@gmail.com">✉️ mushtrigemstone@gmail.com</a>
 <a href="https://www.instagram.com/mushtarigems" target="_blank" rel="noopener">Instagram @mushtarigems</a>
 <a href="https://facebook.com/MushtriGemstone" target="_blank" rel="noopener">Facebook @MushtriGemstone</a>
