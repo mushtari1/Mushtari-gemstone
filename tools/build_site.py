@@ -427,8 +427,8 @@ def home():
 <a class="btn btn-line" href="#mystone">Aapka Pathar Kaun Sa Hai?</a>
 </div></section>
 <section id="pehchan-video" style="padding:30px 0 6px"><div class="wrap" style="max-width:460px">
-<div class="h2" style="margin-bottom:14px"><h2>Asli Pathar ki Pehchan</h2><div class="orn"><i></i>{DIAMOND}<i></i></div><p>Roshni, wazan, gem tester aur lab report: har pathar ki jaanch</p></div>
-<video class="hv" src="media/hero.mp4?v=2" poster="media/hero.jpg?v=2" autoplay muted loop playsinline controls preload="metadata" aria-label="Asli pathar ki pehchan: Mushtari Gemstone ki jaanch"></video>
+<div class="h2" style="margin-bottom:14px"><h2>Asli Pathar ki Pehchan</h2><div class="orn"><i></i>{DIAMOND}<i></i></div><p>5 aasaan qadam: roshni, loupe, wazan, gem tester aur lab report (awaaz ke liye 🔊 dabayein)</p></div>
+<video class="hv" src="media/hero.mp4?v=3" poster="media/hero.jpg?v=3" autoplay muted loop playsinline controls preload="metadata" aria-label="Asli pathar ki pehchan: Mushtari Gemstone ki jaanch"></video>
 </div></section>
 <section style="padding:20px 0"><div class="wrap" style="max-width:820px;text-align:center">
 <h2 class="bigh">Buy Natural Gemstones in <span>Pakistan</span> and Custom <span>Rings</span></h2>
