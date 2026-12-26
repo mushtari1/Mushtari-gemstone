@@ -268,6 +268,9 @@ footer .logo{display:inline-flex}
 .hero .jup-row .gems{margin:0}
 .jup-label{font-family:'Cinzel',serif;font-weight:800;font-size:.75rem;color:#f6dc8a;letter-spacing:1.5px;margin-top:4px}.jup-ur{font-family:'Noto Nastaliq Urdu',serif;font-size:.78rem;color:#f5d33a;line-height:1.9}
 @media(max-width:760px){.hero .gems img{width:60px;height:60px;margin:0 -6px}.hero .gems img.xs{display:none}.hero .jup-row{gap:0}}
+.cardsec{display:grid;gap:22px;align-items:center}.cardsec img{width:100%;border-radius:16px}
+@media(min-width:860px){.cardsec{grid-template-columns:1fr 1fr}}
+.ticks{list-style:none;padding:0;margin:0 0 16px}.ticks li{padding:4px 0 4px 26px;position:relative}.ticks li:before{content:"✦";position:absolute;left:0;color:var(--tan2)}
 .crumb{font-size:.82rem;color:var(--muted);padding:14px 0}.crumb a{color:var(--tan2)}
 .sp{display:grid;grid-template-columns:1fr;gap:26px;align-items:start}
 @media(min-width:850px){.sp{grid-template-columns:420px 1fr}}
@@ -459,6 +462,12 @@ def home():
 <p style="text-align:center;margin-top:14px"><a class="btn btn-wa" href="{wa("Assalam o Alaikum, mujhe aap ke stock ke pathar dekhne hain.")}" target="_blank" rel="noopener">Aur Stock WhatsApp par Dekhein</a></p>
 </div></section>
 <section id="faq"><div class="wrap" style="max-width:860px"><div class="h2"><h2>Aam Sawalat (FAQ)</h2></div>{"".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in HOME_FAQ)}</div></section>
+<section id="card" style="background:#fff"><div class="wrap" style="max-width:980px"><div class="cardsec">
+<img loading="lazy" src="media/warranty-card.jpg" alt="Mushtari Gemstone Warranty and Certificate Card" width="900" height="900">
+<div><div class="kick" style="color:var(--tan2)">HAR PATHAR KE SAATH</div><h2 class="bigh" style="text-align:left">Warranty &amp; <span>Certificate Card</span></h2>
+<p style="color:#555;margin:10px 0">Mushtari Gemstone se liya gaya har pathar apne Warranty &amp; Certificate Card ke saath aata hai. Card par pathar ka naam, wazan (carat), shape aur rang, tareekh, aur Muhammad Afroz ke dastakhat hote hain.</p>
+<ul class="ticks"><li>Card ka apna number</li><li>Pathar ki poori tafseel</li><li>Lab report ho to us ka number bhi card par</li><li>QR code se seedha website</li></ul>
+<a class="btn btn-wa" href="{wa("Assalam o Alaikum, mujhe certificate card ke saath pathar chahiye.")}" target="_blank" rel="noopener">WhatsApp par Poochein</a></div></div></div></section>
 <section id="how" style="background:#111;color:#eee"><div class="wrap"><div class="h2"><h2 style="color:#f6dc8a">Order Kaise Karein</h2><div class="orn"><i></i>{DIAMOND}<i></i></div></div>
 <div class="steps"><div><em>1</em><b>WhatsApp karein</b><p>Pathar ka naam ya apni zaroorat batayein.</p></div>
 <div><em>2</em><b>Photo + Video</b><p>Asli pathar ki photo, video, wazan aur certificate ki maloomat.</p></div>
