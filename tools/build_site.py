@@ -465,8 +465,8 @@ def home():
 <section id="card" style="background:#fff"><div class="wrap" style="max-width:980px"><div class="cardsec">
 <img loading="lazy" src="media/warranty-card.jpg" alt="Mushtari Gemstone Warranty and Certificate Card" width="900" height="900">
 <div><div class="kick" style="color:var(--tan2)">HAR PATHAR KE SAATH</div><h2 class="bigh" style="text-align:left">Warranty &amp; <span>Certificate Card</span></h2>
-<p style="color:#555;margin:10px 0">Mushtari Gemstone se liya gaya har pathar apne Warranty &amp; Certificate Card ke saath aata hai. Card par pathar ka naam, wazan (carat), shape aur rang, tareekh, aur Muhammad Afroz ke dastakhat hote hain.</p>
-<ul class="ticks"><li>Card ka apna number</li><li>Pathar ki poori tafseel</li><li>Lab report ho to us ka number bhi card par</li><li>QR code se seedha website</li></ul>
+<p style="color:#555;margin:10px 0">Mushtari Gemstone se liya gaya har pathar apne Warranty &amp; Certificate Card ke saath aata hai. Card par Mushtari Gemstone ki taraf se asli (natural) pathar ki tasdeeq ka note, tareekh aur dastakhat hote hain.</p>
+<ul class="ticks"><li>Asli pathar ki tasdeeq</li><li>Tareekh aur dastakhat</li><li>Qeemti pathar ke saath lab report ki rehnumai alag se</li></ul>
 <a class="btn btn-wa" href="{wa("Assalam o Alaikum, mujhe certificate card ke saath pathar chahiye.")}" target="_blank" rel="noopener">WhatsApp par Poochein</a></div></div></div></section>
 <section id="how" style="background:#111;color:#eee"><div class="wrap"><div class="h2"><h2 style="color:#f6dc8a">Order Kaise Karein</h2><div class="orn"><i></i>{DIAMOND}<i></i></div></div>
 <div class="steps"><div><em>1</em><b>WhatsApp karein</b><p>Pathar ka naam ya apni zaroorat batayein.</p></div>
