@@ -452,6 +452,23 @@ window.__astro = astro;
   window.installMushtriApp=function(){
     ev('app_install_click');
     if(deferred){deferred.prompt();deferred.userChoice.finally(function(){deferred=null;});return;}
+    // user 2026-12-28 "Mushtari Gems wali download nahi ho rahi doosre mobile mein": without Chrome's prompt (Instagram/WhatsApp
+    // browser, Samsung/Xiaomi browser, old Chrome) the button only showed steps. Android now gets the Mushtari Gems APK (TWA of this site).
+    var ua=navigator.userAgent, apk='/Mushtari-Gems.apk';
+    if(/Android/i.test(ua)){
+      ev('gems_apk_download');
+      var box=document.getElementById('app-install-steps');
+      if(/Instagram|FBAN|FBAV|FB_IAB|FBIOS|musical_ly|Bytedance|TikTok|Snapchat|Line\/|Twitter|WhatsApp/i.test(ua)){
+        box.innerHTML='<b>Instagram/Facebook ke andar app install nahi hoti.</b><br>Chrome khul raha hai, wahan download shuru ho jayegi. Na khule to upar <b>⋮</b> dabayein aur <b>Open in Chrome</b> chunein.';
+        document.getElementById('app-install-help').style.display='flex';
+        location.href='intent://mushtarigemjewller.com'+apk+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent('https://mushtarigemjewller.com'+apk)+';end';
+        return;
+      }
+      var a=document.createElement('a'); a.href='https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/apps/gems-app/release/Mushtari-Gems-1.0.apk'; /* raw GitHub file: the installed web-app cannot catch this link, Chrome downloads it */ document.body.appendChild(a); a.click(); a.remove();
+      box.innerHTML='<b>Mushtari Gems App ki download shuru ho gayi.</b> Ab:<br>1️⃣ Upar notification mein ya <b>Downloads</b> mein <b>Mushtari-Gems-1.0.apk</b> par tap karein<br>2️⃣ <b>"Install unknown apps"</b> ka sawal aaye to <b>Settings</b> dabayein, <b>Allow from this source</b> on karein, wapas aayein<br>3️⃣ <b>Install</b> dabayein, phir <b>Open</b> ✅<br><br><span style="color:#94a3b8;font-size:.8rem">Play Protect warning aaye to <b>More details → Install anyway</b>. Download na ho to Chrome mein upar <b>⋮</b> → <b>Install app</b> bhi chalta hai.</span>';
+      document.getElementById('app-install-help').style.display='flex';
+      return;
+    }
     var ios=/iPhone|iPad|iPod/i.test(navigator.userAgent),steps;
     if(ios) steps='<b>iPhone / iPad (Safari):</b><br>1️⃣ Neeche <b>Share ⬆️</b> button dabayein<br>2️⃣ <b>"Add to Home Screen"</b> chunein<br>3️⃣ Upar <b>"Add"</b> dabayein ✅';
     else steps='<b>Android (Chrome):</b><br>1️⃣ Upar kone mein <b>⋮</b> (3 dots) dabayein<br>2️⃣ <b>"Install app"</b> ya <b>"Add to Home screen"</b> chunein<br>3️⃣ <b>"Install"</b> dabayein ✅<br><br><span style="color:#94a3b8;font-size:.8rem">Instagram/Facebook ke andar khuli ho to pehle ⋮ se "Open in Chrome" karein.</span>';

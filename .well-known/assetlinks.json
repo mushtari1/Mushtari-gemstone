@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mushtarigems.app",
+    "sha256_cert_fingerprints": [
+      "AF:28:E3:25:BF:67:57:AC:84:85:F3:5D:A7:9D:D6:24:A3:01:D6:30:2F:1B:FA:D2:16:38:C7:3A:30:FD:A9:2A"
+    ]
+  }
+}]
