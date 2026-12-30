@@ -2,6 +2,27 @@
  "channel": "https://www.youtube.com/@MUSHTARIGEMS",
  "videos": [
   {
+   "id": "HIgckxP85Ds",
+   "kind": "pathar",
+   "label": "Aaj ka Pathar",
+   "date": "2026-12-30",
+   "title": "Zabarjad Ka Sach | Kya Yeh Jannat Ka Pathar Hai? | Aaj Ka Pathar"
+  },
+  {
+   "id": "btEo2SHGfoY",
+   "kind": "nazakat",
+   "label": "Pathar ki Nazakat",
+   "date": "2026-12-30",
+   "title": "Bartan, Sabun, Cream: Angoothi Kab Utaarein? | Pathar Ki Nazakat"
+  },
+  {
+   "id": "VLpw3GB7v-o",
+   "kind": "collection",
+   "label": "Collection",
+   "date": "2026-12-30",
+   "title": "Neela Emerald-Cut Pathar | Mushtari Gems Collection"
+  },
+  {
    "id": "V1v4gZUSZZU",
    "kind": "pathar",
    "label": "Aaj ka Pathar",
