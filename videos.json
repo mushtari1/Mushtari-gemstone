@@ -2,6 +2,27 @@
  "channel": "https://www.youtube.com/@MUSHTARIGEMS",
  "videos": [
   {
+   "id": "Jm48AgRRFqg",
+   "kind": "pathar",
+   "label": "Aaj ka Pathar",
+   "date": "2026-12-31",
+   "title": "Lahsunia Ka Sach | Har Kisi Ko Raas Nahi Aata? | Aaj Ka Pathar"
+  },
+  {
+   "id": "M223R13JGxU",
+   "kind": "nazakat",
+   "label": "Pathar ki Nazakat",
+   "date": "2026-12-31",
+   "title": "Heera Dhundla Kyun Lagta Hai? Ghar Par Saaf Karne Ka Sahi Tareeqa | Pathar Ki Nazakat"
+  },
+  {
+   "id": "uSpMM8xywWA",
+   "kind": "collection",
+   "label": "Collection",
+   "date": "2026-12-31",
+   "title": "Surkh Gulabi Oval Pathar | Mushtari Gems Collection"
+  },
+  {
    "id": "HIgckxP85Ds",
    "kind": "pathar",
    "label": "Aaj ka Pathar",
